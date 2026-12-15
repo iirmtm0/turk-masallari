@@ -1,15 +1,12 @@
 
 <!DOCTYPE html>
+
 <html lang="tr">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Türk Masalları Dünyası</title>
-
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Türk Masalları Dünyası</title>
+<style>
 
         body {
             background-color: #F6F1E7;
@@ -106,58 +103,133 @@
         }
 
     </style>
+<style>
+.final-bolum {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #FFFCF6;
+    border: 1px solid #C9D4C3;
+    border-radius: 10px;
+    text-align: left;
+}
 
-</head>
+.final-bolum h3 {
+    color: #526F57;
+    margin-top: 25px;
+}
 
+.final-bolum img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.istatistik {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: #DCE8D5;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.tablo-alani {
+    overflow-x: auto;
+}
+
+.final-bolum table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.final-bolum th {
+    background-color: #526F57;
+    color: white;
+}
+
+.final-bolum td,
+.final-bolum th {
+    padding: 12px;
+    border: 1px solid #C9D4C3;
+    text-align: left;
+}
+
+.final-bolum details {
+    background-color: #DCE8D5;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#kitap-formu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#kitap-arama {
+    flex: 1;
+    min-width: 150px;
+    padding: 12px;
+    border: 1px solid #C9D4C3;
+    border-radius: 5px;
+    font-family: Georgia, serif;
+}
+
+#kitap-sonuclari {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.kitap-karti {
+    background-color: white;
+    border: 1px solid #C9D4C3;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.kitap-karti img {
+    height: 180px;
+    width: auto;
+    object-fit: contain;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+</style></head>
 <body>
-
-    <h1>Türk Masalları Dünyası</h1>
-
-    <p>Bir varmış, bir yokmuş...</p>
-
-    <p>Türk masalları sitemize hoş geldiniz!</p>
-
-    <h2>Masallarımız</h2>
-
-    <div class="menu">
-
-        <a href="#masal1">Keloğlan</a>
-
-        <a href="#masal2">Zümrüdüanka Kuşu</a>
-
-        <a href="#masal3">Üç Turunçlar</a>
-
-        <a href="#masal4">Açıl Sofram Açıl</a>
-
-        <a href="#masal5">Altın Bülbül</a>
-
-        <a href="#masal6">Tuz Kadar Sevgi</a>
-
-        <a href="#masal7">Nardaniye Hanım</a>
-
-        <a href="#masal8">Korkak Adam ve Devler</a>
-
-        <a href="#masal9">Ali Cengiz Oyunu</a>
-
-        <a href="#masal10">Dört Öğüt</a>
-
-        <a href="#hakkinda">Hakkında</a>
-
-        <a href="#kaynakca">Kaynakça</a>
-
-    </div>
-
-    <div class="masal" id="masal1">
-
-        <h2>1. Keloğlan</h2>
-
-        <button onclick="masalGoster('metin1')">
+<h1>Türk Masalları Dünyası</h1>
+<p>Bir varmış, bir yokmuş...</p>
+<p>Türk masalları sitemize hoş geldiniz!</p>
+<h2>Masallarımız</h2>
+<div class="menu">
+<a href="#masal1">Keloğlan</a>
+<a href="#masal2">Zümrüdüanka Kuşu</a>
+<a href="#masal3">Üç Turunçlar</a>
+<a href="#masal4">Açıl Sofram Açıl</a>
+<a href="#masal5">Altın Bülbül</a>
+<a href="#masal6">Tuz Kadar Sevgi</a>
+<a href="#masal7">Nardaniye Hanım</a>
+<a href="#masal8">Korkak Adam ve Devler</a>
+<a href="#masal9">Ali Cengiz Oyunu</a>
+<a href="#masal10">Dört Öğüt</a>
+<a href="#hakkinda">Hakkında</a>
+<a href="#kaynakca">Kaynakça</a>
+<a href="#analizler">Masal Analizleri</a><a href="#kitap-kesfet">Kitap Keşfet</a></div>
+<div class="masal" id="masal1">
+<h2>1. Keloğlan</h2>
+<button onclick="masalGoster('metin1')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin1">
-
-            <p>
+<div class="metin" id="metin1">
+<p>
                 Bir varmış, bir yokmuş.
                 Keloğlan adında bir delikanlı
                 annesiyle birlikte yaşarmış.
@@ -165,8 +237,7 @@
                 Bu küçücük nohuttan zengin
                 olmanın hayalini kurmuş.
             </p>
-
-            <p>
+<p>
                 Keloğlan bir yolculuğa çıkmış.
                 Karşılaştığı zengin bir adama
                 kendisini büyük bir tüccar
@@ -174,8 +245,7 @@
                 Adam ona güzel kıyafetler
                 ve bir at vermiş.
             </p>
-
-            <p>
+<p>
                 Keloğlan Halep'e giderek
                 valinin kızıyla evlenmiş.
                 Bir süre sonra parası bitmiş.
@@ -183,42 +253,32 @@
                 keserken içinden altınlar
                 çıktığını görmüş.
             </p>
-
-            <p>
+<p>
                 Bu parayla ticarete başlamış.
                 Böylece yeniden zengin olmuş
                 ve mutlu bir yaşam sürmüş.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Keloğlan Masalı,
             Salih San derlemesi.
             Kısa uyarlama.
         </p>
-
-    </div>
-
-    <div class="masal" id="masal2">
-
-        <h2>2. Zümrüdüanka Kuşu</h2>
-
-        <button onclick="masalGoster('metin2')">
+</div>
+<div class="masal" id="masal2">
+<h2>2. Zümrüdüanka Kuşu</h2>
+<button onclick="masalGoster('metin2')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin2">
-
-            <p>
+<div class="metin" id="metin2">
+<p>
                 Bir zamanlar üç oğlu olan
                 bir padişah varmış.
                 Sarayının bahçesindeki
                 değerli elmaları her yıl
                 bir dev çalarmış.
             </p>
-
-            <p>
+<p>
                 Padişahın en küçük oğlu
                 devi takip ederek derin
                 bir kuyuya inmiş.
@@ -226,67 +286,54 @@
                 son vermiş fakat
                 ağabeyleri onu kuyuda bırakmış.
             </p>
-
-            <p>
+<p>
                 Delikanlı yer altında
                 Zümrüdüanka Kuşu'nun
                 yavrularını bir yılandan
                 kurtarmış.
             </p>
-
-            <p>
+<p>
                 Zümrüdüanka Kuşu
                 delikanlının yaptığı iyiliği
                 karşılıksız bırakmamış.
                 Onu sırtına alarak
                 yeryüzüne çıkarmış.
             </p>
-
-            <p>
+<p>
                 Delikanlı uzun yolculuğun
                 sonunda ailesine kavuşmuş.
                 Başından geçenleri anlatmış
                 ve mutlu bir hayat sürmüş.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Dipsiz Kuyu Masalı,
             Kültür Portalı.
             Zümrüdüanka motifinden
             kısa uyarlama.
         </p>
-
-    </div>
-
-    <div class="masal" id="masal3">
-
-        <h2>3. Üç Turunçlar</h2>
-
-        <button onclick="masalGoster('metin3')">
+</div>
+<div class="masal" id="masal3">
+<h2>3. Üç Turunçlar</h2>
+<button onclick="masalGoster('metin3')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin3">
-
-            <p>
+<div class="metin" id="metin3">
+<p>
                 Bir padişahın oğlu varmış.
                 Bir gün yaşlı bir kadının
                 testisini kırmış.
                 Kadın da onun üç turunçların
                 aşkına düşmesini dilemiş.
             </p>
-
-            <p>
+<p>
                 Şehzade üç turuncu bulmak
                 için uzun bir yolculuğa çıkmış.
                 Dağları aşmış, ormanlardan
                 geçmiş ve sonunda
                 üç turuncu bulmuş.
             </p>
-
-            <p>
+<p>
                 İlk iki turuncu susuz
                 yerde açmış.
                 İçlerinden çıkan kızları
@@ -296,8 +343,7 @@
                 İçinden güzel bir peri
                 kızı çıkmış.
             </p>
-
-            <p>
+<p>
                 Peri kızı kötü bir büyüyle
                 güvercine dönüşmüş.
                 Şehzade uzun uğraşlardan
@@ -305,44 +351,34 @@
                 Büyü bozulmuş ve
                 sevgililer yeniden kavuşmuş.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Üç Turunçlar,
             Kültür ve Turizm Bakanlığı
             Masallar Arşivi.
             Kısa uyarlama.
         </p>
-
-    </div>
-
-    <div class="masal" id="masal4">
-
-        <h2>4. Açıl Sofram Açıl</h2>
-
-        <button onclick="masalGoster('metin4')">
+</div>
+<div class="masal" id="masal4">
+<h2>4. Açıl Sofram Açıl</h2>
+<button onclick="masalGoster('metin4')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin4">
-
-            <p>
+<div class="metin" id="metin4">
+<p>
                 Keloğlan annesiyle birlikte
                 yoksul bir hayat sürermiş.
                 Bir gün değirmene götürdüğü
                 darıları aç kuşlara vermiş.
             </p>
-
-            <p>
+<p>
                 Daha sonra bir devle
                 karşılaşmış.
                 Dev, Keloğlan'ın cesaretini
                 görünce ona sihirli
                 bir sofra vermiş.
             </p>
-
-            <p>
+<p>
                 Keloğlan sofraya
                 "Açıl sofram açıl!"
                 dediğinde sofrada birbirinden
@@ -350,43 +386,33 @@
                 Keloğlan ve annesi
                 artık aç kalmıyormuş.
             </p>
-
-            <p>
+<p>
                 Bir gün sihirli sofra
                 hırsızlar tarafından çalınmış.
                 Keloğlan devden tekrar
                 yardım istemiş.
             </p>
-
-            <p>
+<p>
                 Devin verdiği sihirli
                 eşyalar sayesinde
                 sofrasını geri almış.
                 Annesiyle birlikte
                 mutlu yaşamış.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Açıl Sofram Açıl,
             masaloku.net.
             Kısa uyarlama.
         </p>
-
-    </div>
-
-    <div class="masal" id="masal5">
-
-        <h2>5. Keloğlan ve Altın Bülbül</h2>
-
-        <button onclick="masalGoster('metin5')">
+</div>
+<div class="masal" id="masal5">
+<h2>5. Keloğlan ve Altın Bülbül</h2>
+<button onclick="masalGoster('metin5')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin5">
-
-            <p>
+<div class="metin" id="metin5">
+<p>
                 Bir padişah camdan
                 güzel bir cami yaptırmış.
                 Yaşlı bir adam ona
@@ -394,8 +420,7 @@
                 Altın Bülbül'ü getirmesini
                 söylemiş.
             </p>
-
-            <p>
+<p>
                 Padişahın üç oğlu kuşu
                 bulmak için yola çıkmış.
                 En küçük oğul büyük
@@ -403,8 +428,7 @@
                 devlerin sarayına ulaşmış
                 ve Altın Bülbül'ü bulmuş.
             </p>
-
-            <p>
+<p>
                 Ağabeyleri onu kıskanarak
                 suya atmış.
                 Küçük oğlan kurtulmuş.
@@ -412,43 +436,33 @@
                 geçirerek Keloğlan
                 görünümüne girmiş.
             </p>
-
-            <p>
+<p>
                 Altın Bülbül sadece
                 gerçek kahraman yanına
                 geldiğinde ötmüş.
                 Padişah gerçeği öğrenmiş
                 ve küçük oğluna kavuşmuş.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Keloğlan ve Altın Bülbül,
             Osman Saygı derlemesi.
             Kısa uyarlama.
         </p>
-
-    </div>
-
-    <div class="masal" id="masal6">
-
-        <h2>6. Tuz Kadar Sevgi</h2>
-
-        <button onclick="masalGoster('metin6')">
+</div>
+<div class="masal" id="masal6">
+<h2>6. Tuz Kadar Sevgi</h2>
+<button onclick="masalGoster('metin6')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin6">
-
-            <p>
+<div class="metin" id="metin6">
+<p>
                 Bir padişah üç oğlunu
                 yanına çağırmış.
                 Onlara kendisini ne kadar
                 sevdiklerini sormuş.
             </p>
-
-            <p>
+<p>
                 Büyük oğulları sevgilerini
                 değerli taşlara ve tatlılara
                 benzetmiş.
@@ -456,8 +470,7 @@
                 "Seni tuz kadar seviyorum"
                 demiş.
             </p>
-
-            <p>
+<p>
                 Padişah bu cevaba kızmış
                 ve oğlunu saraydan
                 uzaklaştırmış.
@@ -465,8 +478,7 @@
                 Küçük oğlan başarılı
                 bir yönetici olmuş.
             </p>
-
-            <p>
+<p>
                 Bir gün babasını yemeğe
                 davet etmiş.
                 Fakat yemeklere hiç
@@ -474,8 +486,7 @@
                 Padişah yemeklerin
                 tadını beğenmemiş.
             </p>
-
-            <p>
+<p>
                 Oğlu tuzun yemekler için
                 ne kadar önemli olduğunu
                 anlatmış.
@@ -483,29 +494,21 @@
                 sonunda anlamış.
                 İkisi de barışmış.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Tuz Kadar Sevgi,
             Kültür ve Turizm Bakanlığı
             Masallar Arşivi.
             Kısa uyarlama.
         </p>
-
-    </div>
-
-    <div class="masal" id="masal7">
-
-        <h2>7. Nardaniye Hanım</h2>
-
-        <button onclick="masalGoster('metin7')">
+</div>
+<div class="masal" id="masal7">
+<h2>7. Nardaniye Hanım</h2>
+<button onclick="masalGoster('metin7')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin7">
-
-            <p>
+<div class="metin" id="metin7">
+<p>
                 Bir zamanlar Nardaniye
                 adında güzel bir kız varmış.
                 Annesi öldükten sonra
@@ -513,24 +516,21 @@
                 Üvey annesi Nardaniye'yi
                 kıskanmaya başlamış.
             </p>
-
-            <p>
+<p>
                 Üvey anne Nardaniye'nin
                 evden uzaklaştırılması için
                 çeşitli oyunlar hazırlamış.
                 Nardaniye bu yüzden
                 çok zor günler geçirmiş.
             </p>
-
-            <p>
+<p>
                 Kötü kalpli üvey anne
                 bir cadıdan yardım almış.
                 Cadının verdiği zehirli
                 sakız yüzünden Nardaniye
                 derin bir uykuya dalmış.
             </p>
-
-            <p>
+<p>
                 Bir şehzade Nardaniye'yi
                 bulmuş.
                 Sakız çıkarılınca
@@ -539,37 +539,28 @@
                 Nardaniye sonunda
                 huzurlu bir hayata kavuşmuş.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Nardaniye Hanım,
             Kültür ve Turizm Bakanlığı
             Masallar Arşivi.
             Kısa uyarlama.
         </p>
-
-    </div>
-
-    <div class="masal" id="masal8">
-
-        <h2>8. Korkak Adam ve Devler</h2>
-
-        <button onclick="masalGoster('metin8')">
+</div>
+<div class="masal" id="masal8">
+<h2>8. Korkak Adam ve Devler</h2>
+<button onclick="masalGoster('metin8')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin8">
-
-            <p>
+<div class="metin" id="metin8">
+<p>
                 Bir zamanlar çok korkak
                 bir adam yaşarmış.
                 Bir gün yolu devlerin
                 yaşadığı büyük bir
                 saraya düşmüş.
             </p>
-
-            <p>
+<p>
                 Devler ona kim olduğunu
                 sormuşlar.
                 Adam kendisinin onların
@@ -578,15 +569,13 @@
                 Sonra adamdan kurtulmaya
                 çalışmışlar.
             </p>
-
-            <p>
+<p>
                 Adam devlerin düzenlediği
                 yarışlara katılmış.
                 Çizmelerine toz doldurarak
                 çok güçlüymüş gibi görünmüş.
             </p>
-
-            <p>
+<p>
                 Başka bir yarışta
                 peynir sıkarak taşı
                 eziyormuş gibi yapmış.
@@ -594,34 +583,25 @@
                 korkarak iki çuval
                 altın vermişler.
             </p>
-
-            <p>
+<p>
                 Adam zekâsı sayesinde
                 devlerden kurtulmuş
                 ve altınlarıyla evine dönmüş.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Korkak Adam ve Devler,
             Kültür Portalı.
             Kısa uyarlama.
         </p>
-
-    </div>
-
-    <div class="masal" id="masal9">
-
-        <h2>9. Keloğlan ve Ali Cengiz Oyunu</h2>
-
-        <button onclick="masalGoster('metin9')">
+</div>
+<div class="masal" id="masal9">
+<h2>9. Keloğlan ve Ali Cengiz Oyunu</h2>
+<button onclick="masalGoster('metin9')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin9">
-
-            <p>
+<div class="metin" id="metin9">
+<p>
                 Bir zamanlar Keloğlan
                 padişahın kızıyla
                 evlenmek istemiş.
@@ -629,16 +609,14 @@
                 oyununu öğrenmesini
                 şart koşmuş.
             </p>
-
-            <p>
+<p>
                 Keloğlan oyunu öğrenmek
                 için bir ustanın
                 yanına gitmiş.
                 Ustası ona sihirli
                 dönüşümleri öğretmiş.
             </p>
-
-            <p>
+<p>
                 Keloğlan öğrendiklerini
                 gizlemiş.
                 Sonunda ustasıyla
@@ -647,8 +625,7 @@
                 ve nesnelere dönüşerek
                 yarışmışlar.
             </p>
-
-            <p>
+<p>
                 Keloğlan zekâsıyla
                 ustasını yenmiş.
                 Padişahın karşısında
@@ -656,45 +633,35 @@
                 ve verdiği sözü
                 yerine getirmiş.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Ali Cengiz Oyunu,
             Türk halk masalı.
             Keloğlan anlatısından
             kısa uyarlama.
         </p>
-
-    </div>
-
-    <div class="masal" id="masal10">
-
-        <h2>10. Dört Öğüt</h2>
-
-        <button onclick="masalGoster('metin10')">
+</div>
+<div class="masal" id="masal10">
+<h2>10. Dört Öğüt</h2>
+<button onclick="masalGoster('metin10')">
             Masalı Göster / Gizle
         </button>
-
-        <div class="metin" id="metin10">
-
-            <p>
+<div class="metin" id="metin10">
+<p>
                 Bir zamanlar yoksul
                 bir adam varmış.
                 Ailesini geçindirmek
                 için uzak bir memlekete
                 çalışmaya gitmiş.
             </p>
-
-            <p>
+<p>
                 Yirmi yıl boyunca
                 bir ağanın yanında çalışmış.
                 Memleketine dönmek
                 istediğinde ağa ona
                 üç lira vermiş.
             </p>
-
-            <p>
+<p>
                 Adam bu parayla
                 ağasından üç öğüt
                 satın almış.
@@ -703,16 +670,14 @@
                 Adam bütün öğütleri
                 dikkatlice dinlemiş.
             </p>
-
-            <p>
+<p>
                 Adam dönüş yolunda
                 aldığı öğütleri
                 dinleyerek birçok
                 tehlikeden kurtulmuş.
                 Sonunda evine ulaşmış.
             </p>
-
-            <p>
+<p>
                 Evinde tanımadığı
                 genç bir adam görünce
                 yanlış bir karar verecekmiş.
@@ -720,8 +685,7 @@
                 hatırlayıp önce
                 gerçeği sormuş.
             </p>
-
-            <p>
+<p>
                 Genç adamın kendi
                 oğlu olduğunu öğrenmiş.
                 Böylece öğütlerin
@@ -729,175 +693,338 @@
                 Ailesine kavuşmanın
                 mutluluğunu yaşamış.
             </p>
-
-        </div>
-
-        <p class="kaynak">
+</div>
+<p class="kaynak">
             Kaynak: Dört Öğüt,
             Kültür Portalı.
             Kısa uyarlama.
         </p>
+</div>
 
-    </div>
+<section class="final-bolum" id="analizler">
+<h2>Masal Analizleri</h2>
+<p>Türk masallarının kelimelerle dolu dünyasını keşfedin.</p>
+<div class="istatistik">
+<p>İncelenen masal: <strong>10</strong></p>
+<p>Toplam kelime: <strong>747</strong></p>
+<p>Ortalama kelime: <strong>74.7</strong></p>
+</div>
+<h3>Masalların Uzunluk Karşılaştırması</h3>
+<img alt="Masal uzunlukları" src="analiz/masal_uzunluklari.png"/>
+<h3>En Çok Kullanılan Kelimeler</h3>
+<img alt="Kelime sıklığı" src="analiz/kelime_sikligi.png"/>
+<h3>Genel Kelime Bulutu</h3>
+<img alt="Kelime bulutu" src="analiz/genel_kelime_bulutu.png"/>
+<details>
+<summary>Her masalın kelime bulutunu incele</summary>
+<img alt="Masalların kelime bulutları" src="analiz/masallarin_kelime_bulutlari.png"/>
+</details>
+<h3>Masalların Benzerlik Analizi</h3>
+<img alt="Benzerlik haritası" src="analiz/masal_benzerlikleri.png"/>
+<h3>Anahtar Kelimeler</h3>
+<div class="tablo-alani">
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th>Masal</th>
+<th>Toplam_Kelime</th>
+<th>Anahtar_Kelimeler</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Keloğlan</td>
+<td>80</td>
+<td>zengin, keloğlan, bitmiş, yaşam, valinin</td>
+</tr>
+<tr>
+<td>2. Zümrüdüanka Kuşu</td>
+<td>73</td>
+<td>zümrüdüanka, kuşu, delikanlı, onu, oğlu</td>
+</tr>
+<tr>
+<td>3. Üç Turunçlar</td>
+<td>78</td>
+<td>turuncu, peri, açmış, kızı, şehzade</td>
+</tr>
+<tr>
+<td>4. Açıl Sofram Açıl</td>
+<td>71</td>
+<td>keloğlan, sihirli, sofra, açıl, annesiyle</td>
+</tr>
+<tr>
+<td>5. Keloğlan ve Altın Bülbül</td>
+<td>71</td>
+<td>bülbül, altın, küçük, padişah, girmiş</td>
+</tr>
+<tr>
+<td>6. Tuz Kadar Sevgi</td>
+<td>79</td>
+<td>padişah, oğlunu, tuz, küçük, oğlu</td>
+</tr>
+<tr>
+<td>7. Nardaniye Hanım</td>
+<td>74</td>
+<td>nardaniye, üvey, sakız, kız, anne</td>
+</tr>
+<tr>
+<td>8. Korkak Adam ve Devler</td>
+<td>72</td>
+<td>devler, adam, devlerin, olduğunu, çizmelerine</td>
+</tr>
+<tr>
+<td>9. Keloğlan ve Ali Cengiz Oyunu</td>
+<td>57</td>
+<td>keloğlan, padişahın, ona, dönüşerek, cengiz</td>
+</tr>
+<tr>
+<td>10. Dört Öğüt</td>
+<td>92</td>
+<td>adam, ağa, öğütleri, öğüdü, genç</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>Analiz Sonuçları ve Yorum</h3>
+<p>İncelenen 10 masal arasında en uzun masal 10. Dört Öğüt, en kısa masal ise 9. Keloğlan ve Ali Cengiz Oyunu olmuştur. En sık kullanılan kelime 'keloğlan' kelimesidir. Kelime kullanımı bakımından en benzer masallar 4. Açıl Sofram Açıl ve 9. Keloğlan ve Ali Cengiz Oyunu olmuştur. Kosinüs benzerlik değerleri 0.22 olarak hesaplanmıştır.</p>
+<p>Kelime kullanımındaki benzerlik, masalların
+konularının aynı olduğu anlamına gelmez.
+Analizde kelimeler köklerine indirgenmemiştir.</p>
+<p>Analizler Google Colab üzerinde Python ile
+gerçekleştirilmiştir.</p>
+</section>
 
-    <div class="masal" id="hakkinda">
+<section class="final-bolum" id="kitap-kesfet">
+<h2>Yeni Masal Kitapları Keşfet</h2>
+<p>Open Library üzerinden masal kitaplarını,
+yazarlarını ve yayın yıllarını keşfedebilirsiniz.</p>
+<form id="kitap-formu">
+<input aria-label="Kitap adı" id="kitap-arama" placeholder="Kitap veya masal adı yazın" required="" type="text" value="Türk masalları"/>
+<button id="arama-butonu" type="submit">Kitap Ara</button>
+</form>
+<p aria-live="polite" id="api-durum"></p>
+<div id="kitap-sonuclari"></div>
+<p class="kaynak">
+Veri kaynağı:
+<a href="https://openlibrary.org/" rel="noopener" target="_blank">Open Library</a>
+</p>
+</section>
+<script>
 
-        <h2>Hakkında</h2>
+document.getElementById("kitap-formu")
+.addEventListener("submit", async function(event) {
 
-        <p>
+    event.preventDefault();
+
+    const arama = document.getElementById("kitap-arama").value.trim();
+    const sonuc = document.getElementById("kitap-sonuclari");
+    const durum = document.getElementById("api-durum");
+    const buton = document.getElementById("arama-butonu");
+
+    if (!arama) {
+        durum.textContent = "Lütfen bir kitap adı yazın.";
+        return;
+    }
+
+    sonuc.replaceChildren();
+    durum.textContent = "Kitaplar aranıyor...";
+    buton.disabled = true;
+
+    try {
+
+        const url = "https://openlibrary.org/search.json?q="
+            + encodeURIComponent(arama)
+            + "&limit=6&fields=title,author_name,first_publish_year,cover_i";
+
+        const cevap = await fetch(url);
+
+        if (!cevap.ok) {
+            throw new Error("API bağlantı hatası");
+        }
+
+        const veri = await cevap.json();
+
+        if (!veri.docs.length) {
+            durum.textContent = "Kitap bulunamadı.";
+            return;
+        }
+
+        durum.textContent = veri.docs.length + " kitap gösteriliyor.";
+
+        veri.docs.forEach(function(kitap) {
+
+            const kart = document.createElement("div");
+            kart.className = "kitap-karti";
+
+            if (kitap.cover_i) {
+                const kapak = document.createElement("img");
+                kapak.src = "https://covers.openlibrary.org/b/id/"
+                    + kitap.cover_i + "-M.jpg";
+                kapak.alt = "Kitap kapağı";
+                kart.appendChild(kapak);
+            }
+
+            const baslik = document.createElement("h3");
+            baslik.textContent = kitap.title || "İsimsiz kitap";
+
+            const yazar = document.createElement("p");
+            yazar.textContent = "Yazar: " +
+                (kitap.author_name || ["Bilinmiyor"]).join(", ");
+
+            const yil = document.createElement("p");
+            yil.textContent = "İlk yayın yılı: " +
+                (kitap.first_publish_year || "Bilinmiyor");
+
+            kart.append(baslik, yazar, yil);
+            sonuc.appendChild(kart);
+
+        });
+
+    } catch (hata) {
+
+        durum.textContent =
+            "Kitap bilgileri alınamadı. Tekrar deneyiniz.";
+
+    } finally {
+
+        buton.disabled = false;
+
+    }
+
+});
+
+</script>
+<div class="masal" id="hakkinda">
+<h2>Hakkında</h2>
+<p>
             Bu web sitesi, Türk halk
             masallarını bir araya getirmek
             ve okuyuculara tanıtmak
             amacıyla hazırlanmıştır.
         </p>
-
-        <p>
+<p>
             Web sitesinde 10 farklı
             Türk masalı bulunmaktadır.
             Masallar kısa uyarlamalar
             şeklinde sunulmuştur.
         </p>
-
-        <p>
+<p>
             Kullanıcılar istedikleri
             masalı menüden seçebilir
             ve butonlara basarak
             masalları okuyabilir.
         </p>
-
-        <p>
+<p>
             Bu web sitesi Programlamaya
-            Giriş dersi vize projesi
+            Giriş dersi Final Projesi
             için hazırlanmıştır.
         </p>
-
-        <p>
+<p>
             Web sitesinin yapımında
             HTML, CSS ve JavaScript
             kullanılmıştır.
         </p>
-
-    </div>
-
-    <div class="masal kaynakca" id="kaynakca">
-
-        <h2>Kaynakça</h2>
-
-        <p>
+</div>
+<div class="masal kaynakca" id="kaynakca">
+<h2>Kaynakça</h2>
+<p>
             Bu web sitesindeki masallar
             aşağıdaki kaynaklardan
             yararlanılarak kısa şekilde
             yeniden anlatılmıştır.
         </p>
-
-        <ol>
-
-            <li>
+<ol>
+<li>
                 Keloğlan Masalı -
                 Kültür Portalı,
                 derleyen Salih San.
                 <a href="https://www.kulturportali.gov.tr/portal/keloglanmasali">
                     Kaynağı Gör
                 </a>
-            </li>
-
-            <li>
+</li>
+<li>
                 Zümrüdüanka Kuşu -
                 Dipsiz Kuyu Masalı,
                 Kültür Portalı.
                 <a href="https://www.kulturportali.gov.tr/turkiye/afyonkarahisar/kulturatlasi/dipsiz-kuyu-masali">
                     Kaynağı Gör
                 </a>
-            </li>
-
-            <li>
+</li>
+<li>
                 Üç Turunçlar -
                 Kültür ve Turizm Bakanlığı,
                 Masallar Arşivi.
                 <a href="https://ekitap.ktb.gov.tr/TR-78473/masallar.html">
                     Kaynağı Gör
                 </a>
-            </li>
-
-            <li>
+</li>
+<li>
                 Açıl Sofram Açıl -
                 Masal Oku.
                 <a href="https://www.masaloku.net/acil-sofram-acil-masali/">
                     Kaynağı Gör
                 </a>
-            </li>
-
-            <li>
+</li>
+<li>
                 Keloğlan ve Altın Bülbül -
                 Kültür Portalı,
                 derleyen Osman Saygı.
                 <a href="https://kulturportali.gov.tr/portal/keloglanvealtinbulbulmasali">
                     Kaynağı Gör
                 </a>
-            </li>
-
-            <li>
+</li>
+<li>
                 Tuz Kadar Sevgi -
                 Kültür ve Turizm Bakanlığı,
                 Masallar Arşivi.
                 <a href="https://ekitap.ktb.gov.tr/TR-78473/masallar.html">
                     Kaynağı Gör
                 </a>
-            </li>
-
-            <li>
+</li>
+<li>
                 Nardaniye Hanım -
                 Kültür ve Turizm Bakanlığı,
                 Masallar Arşivi.
                 <a href="https://ekitap.ktb.gov.tr/TR-78473/masallar.html">
                     Kaynağı Gör
                 </a>
-            </li>
-
-            <li>
+</li>
+<li>
                 Korkak Adam ve Devler -
                 Kültür Portalı.
                 <a href="https://www.kulturportali.gov.tr/portal/korkakadamvedevler">
                     Kaynağı Gör
                 </a>
-            </li>
-
-            <li>
+</li>
+<li>
                 Ali Cengiz Oyunu -
                 Kültür ve Turizm Bakanlığı,
                 Masallar Arşivi.
                 <a href="https://ekitap.ktb.gov.tr/TR-78473/masallar.html">
                     Kaynağı Gör
                 </a>
-            </li>
-
-            <li>
+</li>
+<li>
                 Dört Öğüt -
                 Kültür Portalı.
                 <a href="https://www.kulturportali.gov.tr/portal/dortogut-1">
                     Kaynağı Gör
                 </a>
-            </li>
-
-        </ol>
-
-        <p>
+</li>
+</ol>
+<p>
             Not: Masal metinleri
             kaynaklardan yararlanılarak
             kısaltılmış ve yeniden
             düzenlenmiştir.
         </p>
-
-    </div>
-
-    <p>Türk Masalları Dünyası</p>
-
-    <p>
+</div>
+<p>Türk Masalları Dünyası</p>
+<p>
         Programlamaya Giriş
-        Vize Projesi
+        Final Projesi
     </p>
-
-    <script>
+<script>
 
         function masalGoster(masalId) {
 
@@ -916,7 +1043,5 @@
         }
 
     </script>
-
 </body>
-
 </html>
